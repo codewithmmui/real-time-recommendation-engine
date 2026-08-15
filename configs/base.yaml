@@ -1,0 +1,4 @@
+seed: 42
+event_weights: {impression: 0.1, product_view: 1.0, search_click: 1.5, wishlist: 2.0, add_to_cart: 3.0, recommendation_click: 3.0, purchase: 5.0, remove_from_cart: -1.0}
+retrieval: {embedding_dim: 32, candidates: 500}
+serving: {k: 20, cache_ttl_seconds: 60, p95_target_ms: 100, diversity_lambda: 0.8}

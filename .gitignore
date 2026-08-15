@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+data/raw/*.parquet
+data/processed/*.parquet
+artifacts/*
+!artifacts/.gitkeep
+mlruns/
+*.db
+*.rdb
+.DS_Store

@@ -1,0 +1,36 @@
+Metadata-Version: 2.4
+Name: real-time-recommendation-engine
+Version: 1.0.0
+Summary: Production-grade real-time recommendation engine
+Requires-Python: >=3.12
+License-File: LICENSE
+Requires-Dist: fastapi<1,>=0.115
+Requires-Dist: uvicorn[standard]<1,>=0.30
+Requires-Dist: pydantic<3,>=2.8
+Requires-Dist: pydantic-settings<3,>=2.4
+Requires-Dist: numpy<2,>=1.26
+Requires-Dist: pandas<3,>=2.2
+Requires-Dist: pyarrow<24,>=23
+Requires-Dist: scipy<1.15,>=1.12
+Requires-Dist: scikit-learn<2,>=1.5
+Requires-Dist: torch<3,>=2.2
+Requires-Dist: faiss-cpu<1.10,>=1.8
+Requires-Dist: redis<6,>=5
+Requires-Dist: confluent-kafka<3,>=2.5
+Requires-Dist: prometheus-client<1,>=0.20
+Requires-Dist: structlog<26,>=24
+Requires-Dist: joblib<2,>=1.4
+Requires-Dist: sqlalchemy<3,>=2
+Requires-Dist: psycopg[binary]<4,>=3.2
+Requires-Dist: mlflow-skinny<3,>=2.15
+Requires-Dist: pyyaml<7,>=6
+Requires-Dist: httpx<1,>=0.27
+Provides-Extra: dev
+Requires-Dist: pytest<10,>=9; extra == "dev"
+Requires-Dist: pytest-asyncio<2,>=0.24; extra == "dev"
+Requires-Dist: pytest-cov<8,>=5; extra == "dev"
+Requires-Dist: ruff<1,>=0.6; extra == "dev"
+Requires-Dist: mypy<2,>=1.11; extra == "dev"
+Requires-Dist: pip-audit<3,>=2.7; extra == "dev"
+Requires-Dist: types-PyYAML>=6; extra == "dev"
+Dynamic: license-file

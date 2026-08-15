@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Namespace
+metadata: {name: recommendation}
+---
+apiVersion: v1
+kind: ConfigMap
+metadata: {name: recommendation-config, namespace: recommendation}
+data: {REDIS_URL: redis://redis:6379/0, KAFKA_BOOTSTRAP_SERVERS: kafka:9092}

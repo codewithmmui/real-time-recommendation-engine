@@ -1,0 +1,9 @@
+.git
+.venv
+data/raw
+data/processed
+artifacts
+mlruns
+__pycache__
+*.pyc
+.env
