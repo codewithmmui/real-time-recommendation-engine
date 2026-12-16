@@ -3,6 +3,7 @@ on:
   push: {branches: [main]}
   pull_request:
   schedule: [{cron: "0 4 * * 1"}]
+  workflow_dispatch: {}
 permissions: {contents: read, security-events: write}
 jobs:
   scan:
@@ -17,7 +18,9 @@ jobs:
       - uses: actions/setup-python@v6
         with: {python-version: "3.12"}
       - run: pip install -e . pip-audit && pip-audit
-      - uses: aquasecurity/trivy-action@master
+      # trivy-action v0.36.0, pinned to the resolved commit: a floating branch
+      # would let an upstream change alter the scan without a commit here.
+      - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
         with:
           scan-type: fs
           scan-ref: .
